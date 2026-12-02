@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T18:50:02.577Z",
+  "updatedAt": "2026-12-02T01:45:40.518Z",
   "leagues": [
     {
       "code": "D1",
@@ -130,7 +130,7 @@
       "country": "Espanha",
       "leagueName": "La Liga",
       "tier": "principal",
-      "matchCount": 3558,
+      "matchCount": 3559,
       "teamCount": 31,
       "hasHT": true,
       "hasCorners": true,
@@ -140,7 +140,7 @@
         "pctBtts": 51.3,
         "pctOver25": 47.5,
         "pctHomeWin": 45.1,
-        "pctDraw": 26.4,
+        "pctDraw": 26.5,
         "pctAwayWin": 28.4
       },
       "seasons": [
@@ -161,7 +161,7 @@
       "country": "Espanha",
       "leagueName": "Segunda División",
       "tier": "principal",
-      "matchCount": 4330,
+      "matchCount": 4331,
       "teamCount": 54,
       "hasHT": true,
       "hasCorners": true,
@@ -171,7 +171,7 @@
         "pctBtts": 48.2,
         "pctOver25": 41.1,
         "pctHomeWin": 44.8,
-        "pctDraw": 29.5,
+        "pctDraw": 29.6,
         "pctAwayWin": 25.6
       },
       "seasons": [
@@ -440,7 +440,7 @@
       "country": "Itália",
       "leagueName": "Serie A",
       "tier": "principal",
-      "matchCount": 3548,
+      "matchCount": 3550,
       "teamCount": 32,
       "hasHT": true,
       "hasCorners": true,
@@ -471,7 +471,7 @@
       "country": "Itália",
       "leagueName": "Serie B",
       "tier": "principal",
-      "matchCount": 3603,
+      "matchCount": 3604,
       "teamCount": 53,
       "hasHT": true,
       "hasCorners": true,
@@ -502,7 +502,7 @@
       "country": "Portugal",
       "leagueName": "Primeira Liga",
       "tier": "principal",
-      "matchCount": 2859,
+      "matchCount": 2861,
       "teamCount": 30,
       "hasHT": true,
       "hasCorners": true,
@@ -533,7 +533,7 @@
       "country": "Turquia",
       "leagueName": "Süper Lig",
       "tier": "principal",
-      "matchCount": 3203,
+      "matchCount": 3205,
       "teamCount": 38,
       "hasHT": true,
       "hasCorners": true,
@@ -542,7 +542,7 @@
         "avgGoals": 2.83,
         "pctBtts": 55.7,
         "pctOver25": 54.1,
-        "pctHomeWin": 45.4,
+        "pctHomeWin": 45.3,
         "pctDraw": 25.2,
         "pctAwayWin": 29.4
       },
@@ -564,14 +564,14 @@
       "country": "Argentina",
       "leagueName": "Liga Profesional",
       "tier": "extra",
-      "matchCount": 4369,
+      "matchCount": 4373,
       "teamCount": 40,
       "hasHT": false,
       "hasCorners": false,
       "hasCards": false,
       "agg": {
         "avgGoals": 2.2,
-        "pctBtts": 44.4,
+        "pctBtts": 44.3,
         "pctOver25": 37.9,
         "pctHomeWin": 42.5,
         "pctDraw": 30.6,
@@ -595,7 +595,7 @@
       "country": "Áustria",
       "leagueName": "Bundesliga",
       "tier": "extra",
-      "matchCount": 1816,
+      "matchCount": 1822,
       "teamCount": 19,
       "hasHT": false,
       "hasCorners": false,
@@ -603,8 +603,8 @@
       "agg": {
         "avgGoals": 2.91,
         "pctBtts": 55,
-        "pctOver25": 55.8,
-        "pctHomeWin": 40.4,
+        "pctOver25": 55.9,
+        "pctHomeWin": 40.3,
         "pctDraw": 25.4,
         "pctAwayWin": 34.3
       },
@@ -626,7 +626,7 @@
       "country": "Brasil",
       "leagueName": "Série A",
       "tier": "extra",
-      "matchCount": 3782,
+      "matchCount": 3790,
       "teamCount": 33,
       "hasHT": false,
       "hasCorners": false,
@@ -635,9 +635,9 @@
         "avgGoals": 2.41,
         "pctBtts": 49.2,
         "pctOver25": 43.7,
-        "pctHomeWin": 47.4,
+        "pctHomeWin": 47.3,
         "pctDraw": 27.3,
-        "pctAwayWin": 25.3
+        "pctAwayWin": 25.4
       },
       "seasons": [
         "2017",
@@ -688,7 +688,7 @@
       "country": "Dinamarca",
       "leagueName": "Superliga",
       "tier": "extra",
-      "matchCount": 1995,
+      "matchCount": 2001,
       "teamCount": 20,
       "hasHT": false,
       "hasCorners": false,
@@ -697,7 +697,7 @@
         "avgGoals": 2.87,
         "pctBtts": 58.2,
         "pctOver25": 55.6,
-        "pctHomeWin": 43.3,
+        "pctHomeWin": 43.2,
         "pctDraw": 26.2,
         "pctAwayWin": 30.6
       },
@@ -719,7 +719,7 @@
       "country": "EUA",
       "leagueName": "MLS",
       "tier": "extra",
-      "matchCount": 4608,
+      "matchCount": 4616,
       "teamCount": 30,
       "hasHT": false,
       "hasCorners": false,
@@ -728,9 +728,9 @@
         "avgGoals": 2.99,
         "pctBtts": 59.4,
         "pctOver25": 59,
-        "pctHomeWin": 48.5,
+        "pctHomeWin": 48.6,
         "pctDraw": 25,
-        "pctAwayWin": 26.5
+        "pctAwayWin": 26.4
       },
       "seasons": [
         "2017",
@@ -812,7 +812,7 @@
       "country": "Japão",
       "leagueName": "J1 League",
       "tier": "extra",
-      "matchCount": 2838,
+      "matchCount": 3154,
       "teamCount": 34,
       "hasHT": false,
       "hasCorners": false,
@@ -821,11 +821,12 @@
         "avgGoals": 2.59,
         "pctBtts": 50.8,
         "pctOver25": 48,
-        "pctHomeWin": 41.1,
-        "pctDraw": 25.5,
+        "pctHomeWin": 41.2,
+        "pctDraw": 25.3,
         "pctAwayWin": 33.4
       },
       "seasons": [
+        "2017",
         "2018",
         "2019",
         "2020",
@@ -834,7 +835,6 @@
         "2023",
         "2024",
         "2025",
-        "2026",
         "2026/2027"
       ]
     },
@@ -843,7 +843,7 @@
       "country": "México",
       "leagueName": "Liga MX",
       "tier": "extra",
-      "matchCount": 3142,
+      "matchCount": 3146,
       "teamCount": 22,
       "hasHT": false,
       "hasCorners": false,
@@ -874,18 +874,18 @@
       "country": "Noruega",
       "leagueName": "Eliteserien",
       "tier": "extra",
-      "matchCount": 2388,
+      "matchCount": 2396,
       "teamCount": 28,
       "hasHT": false,
       "hasCorners": false,
       "hasCards": false,
       "agg": {
-        "avgGoals": 3.04,
+        "avgGoals": 3.05,
         "pctBtts": 57.9,
-        "pctOver25": 59.1,
-        "pctHomeWin": 46.9,
-        "pctDraw": 23.9,
-        "pctAwayWin": 29.2
+        "pctOver25": 59.2,
+        "pctHomeWin": 47,
+        "pctDraw": 23.8,
+        "pctAwayWin": 29.1
       },
       "seasons": [
         "2017",
@@ -905,7 +905,7 @@
       "country": "Polônia",
       "leagueName": "Ekstraklasa",
       "tier": "extra",
-      "matchCount": 2791,
+      "matchCount": 2800,
       "teamCount": 32,
       "hasHT": false,
       "hasCorners": false,
@@ -916,7 +916,7 @@
         "pctOver25": 49.8,
         "pctHomeWin": 44.5,
         "pctDraw": 26.5,
-        "pctAwayWin": 29
+        "pctAwayWin": 29.1
       },
       "seasons": [
         "2017/2018",
@@ -936,18 +936,18 @@
       "country": "Romênia",
       "leagueName": "Liga I",
       "tier": "extra",
-      "matchCount": 2849,
+      "matchCount": 2857,
       "teamCount": 34,
       "hasHT": false,
       "hasCorners": false,
       "hasCards": false,
       "agg": {
         "avgGoals": 2.42,
-        "pctBtts": 47.6,
+        "pctBtts": 47.5,
         "pctOver25": 43.2,
         "pctHomeWin": 42.9,
-        "pctDraw": 27.5,
-        "pctAwayWin": 29.7
+        "pctDraw": 27.4,
+        "pctAwayWin": 29.6
       },
       "seasons": [
         "2017/2018",
@@ -998,18 +998,18 @@
       "country": "Suécia",
       "leagueName": "Allsvenskan",
       "tier": "extra",
-      "matchCount": 2406,
+      "matchCount": 2414,
       "teamCount": 31,
       "hasHT": false,
       "hasCorners": false,
       "hasCards": false,
       "agg": {
         "avgGoals": 2.77,
-        "pctBtts": 52.7,
-        "pctOver25": 53.1,
+        "pctBtts": 52.6,
+        "pctOver25": 53,
         "pctHomeWin": 42.9,
         "pctDraw": 24.5,
-        "pctAwayWin": 32.7
+        "pctAwayWin": 32.6
       },
       "seasons": [
         "2017",
@@ -1029,18 +1029,18 @@
       "country": "Suíça",
       "leagueName": "Super League",
       "tier": "extra",
-      "matchCount": 1859,
+      "matchCount": 1865,
       "teamCount": 18,
       "hasHT": false,
       "hasCorners": false,
       "hasCards": false,
       "agg": {
-        "avgGoals": 3.07,
+        "avgGoals": 3.06,
         "pctBtts": 61.3,
         "pctOver25": 59.4,
         "pctHomeWin": 43.1,
-        "pctDraw": 25.8,
-        "pctAwayWin": 31.1
+        "pctDraw": 25.9,
+        "pctAwayWin": 31
       },
       "seasons": [
         "2017/2018",
