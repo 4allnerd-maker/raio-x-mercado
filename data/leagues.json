@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T06:43:33.119Z",
+  "updatedAt": "2026-12-04T14:35:57.399Z",
   "leagues": [
     {
       "code": "D1",
@@ -99,15 +99,15 @@
       "country": "Escócia",
       "leagueName": "Premiership",
       "tier": "principal",
-      "matchCount": 2092,
+      "matchCount": 2098,
       "teamCount": 16,
       "hasHT": true,
       "hasCorners": true,
       "hasCards": true,
       "agg": {
         "avgGoals": 2.71,
-        "pctBtts": 49,
-        "pctOver25": 52,
+        "pctBtts": 49.1,
+        "pctOver25": 52.1,
         "pctHomeWin": 44.3,
         "pctDraw": 23.7,
         "pctAwayWin": 32
@@ -130,7 +130,7 @@
       "country": "Espanha",
       "leagueName": "La Liga",
       "tier": "principal",
-      "matchCount": 3559,
+      "matchCount": 3561,
       "teamCount": 31,
       "hasHT": true,
       "hasCorners": true,
@@ -316,7 +316,7 @@
       "country": "Inglaterra",
       "leagueName": "Premier League",
       "tier": "principal",
-      "matchCount": 3540,
+      "matchCount": 3550,
       "teamCount": 34,
       "hasHT": true,
       "hasCorners": true,
@@ -325,9 +325,9 @@
         "avgGoals": 2.84,
         "pctBtts": 52.9,
         "pctOver25": 54.2,
-        "pctHomeWin": 44,
+        "pctHomeWin": 44.1,
         "pctDraw": 23.5,
-        "pctAwayWin": 32.5
+        "pctAwayWin": 32.4
       },
       "seasons": [
         "1718",
@@ -378,17 +378,17 @@
       "country": "Inglaterra",
       "leagueName": "League One",
       "tier": "principal",
-      "matchCount": 5007,
+      "matchCount": 5019,
       "teamCount": 60,
       "hasHT": true,
       "hasCorners": true,
       "hasCards": true,
       "agg": {
         "avgGoals": 2.62,
-        "pctBtts": 51.5,
+        "pctBtts": 51.6,
         "pctOver25": 49.3,
         "pctHomeWin": 43.2,
-        "pctDraw": 25.7,
+        "pctDraw": 25.8,
         "pctAwayWin": 31.1
       },
       "seasons": [
@@ -409,17 +409,17 @@
       "country": "Inglaterra",
       "leagueName": "League Two",
       "tier": "principal",
-      "matchCount": 5056,
+      "matchCount": 5067,
       "teamCount": 54,
       "hasHT": true,
       "hasCorners": true,
       "hasCards": true,
       "agg": {
         "avgGoals": 2.55,
-        "pctBtts": 51.7,
+        "pctBtts": 51.6,
         "pctOver25": 47.1,
         "pctHomeWin": 42.8,
-        "pctDraw": 27.3,
+        "pctDraw": 27.2,
         "pctAwayWin": 30
       },
       "seasons": [
@@ -626,7 +626,7 @@
       "country": "Brasil",
       "leagueName": "Série A",
       "tier": "extra",
-      "matchCount": 3790,
+      "matchCount": 3800,
       "teamCount": 33,
       "hasHT": false,
       "hasCorners": false,
@@ -635,9 +635,9 @@
         "avgGoals": 2.41,
         "pctBtts": 49.2,
         "pctOver25": 43.7,
-        "pctHomeWin": 47.3,
+        "pctHomeWin": 47.4,
         "pctDraw": 27.3,
-        "pctAwayWin": 25.4
+        "pctAwayWin": 25.3
       },
       "seasons": [
         "2017",
@@ -719,7 +719,7 @@
       "country": "EUA",
       "leagueName": "MLS",
       "tier": "extra",
-      "matchCount": 4616,
+      "matchCount": 4619,
       "teamCount": 30,
       "hasHT": false,
       "hasCorners": false,
@@ -843,7 +843,7 @@
       "country": "México",
       "leagueName": "Liga MX",
       "tier": "extra",
-      "matchCount": 3146,
+      "matchCount": 3148,
       "teamCount": 22,
       "hasHT": false,
       "hasCorners": false,
@@ -854,7 +854,7 @@
         "pctOver25": 51.2,
         "pctHomeWin": 44.8,
         "pctDraw": 26.3,
-        "pctAwayWin": 28.9
+        "pctAwayWin": 28.8
       },
       "seasons": [
         "2017/2018",
