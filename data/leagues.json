@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:20:52.978Z",
+  "updatedAt": "2026-12-10T22:16:30.840Z",
   "leagues": [
     {
       "code": "D1",
@@ -130,14 +130,14 @@
       "country": "Espanha",
       "leagueName": "La Liga",
       "tier": "principal",
-      "matchCount": 3571,
+      "matchCount": 3572,
       "teamCount": 31,
       "hasHT": true,
       "hasCorners": true,
       "hasCards": true,
       "agg": {
         "avgGoals": 2.6,
-        "pctBtts": 51.4,
+        "pctBtts": 51.3,
         "pctOver25": 47.6,
         "pctHomeWin": 45.1,
         "pctDraw": 26.4,
@@ -161,16 +161,16 @@
       "country": "Espanha",
       "leagueName": "Segunda División",
       "tier": "principal",
-      "matchCount": 4342,
+      "matchCount": 4345,
       "teamCount": 54,
       "hasHT": true,
       "hasCorners": true,
       "hasCards": true,
       "agg": {
         "avgGoals": 2.31,
-        "pctBtts": 48.2,
-        "pctOver25": 41.1,
-        "pctHomeWin": 44.8,
+        "pctBtts": 48.1,
+        "pctOver25": 41,
+        "pctHomeWin": 44.9,
         "pctDraw": 29.6,
         "pctAwayWin": 25.6
       },
@@ -347,7 +347,7 @@
       "country": "Inglaterra",
       "leagueName": "Championship",
       "tier": "principal",
-      "matchCount": 5196,
+      "matchCount": 5208,
       "teamCount": 48,
       "hasHT": true,
       "hasCorners": true,
@@ -356,8 +356,8 @@
         "avgGoals": 2.55,
         "pctBtts": 51.4,
         "pctOver25": 47.8,
-        "pctHomeWin": 43.1,
-        "pctDraw": 26.5,
+        "pctHomeWin": 43,
+        "pctDraw": 26.6,
         "pctAwayWin": 30.4
       },
       "seasons": [
@@ -471,7 +471,7 @@
       "country": "Itália",
       "leagueName": "Serie B",
       "tier": "principal",
-      "matchCount": 3614,
+      "matchCount": 3624,
       "teamCount": 53,
       "hasHT": true,
       "hasCorners": true,
@@ -480,7 +480,7 @@
         "avgGoals": 2.5,
         "pctBtts": 53.8,
         "pctOver25": 45.4,
-        "pctHomeWin": 41.1,
+        "pctHomeWin": 41.2,
         "pctDraw": 32,
         "pctAwayWin": 26.8
       },
