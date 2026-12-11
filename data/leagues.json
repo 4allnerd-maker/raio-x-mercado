@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:16:30.840Z",
+  "updatedAt": "2026-12-11T23:06:33.808Z",
   "leagues": [
     {
       "code": "D1",
@@ -843,7 +843,7 @@
       "country": "México",
       "leagueName": "Liga MX",
       "tier": "extra",
-      "matchCount": 3150,
+      "matchCount": 3151,
       "teamCount": 22,
       "hasHT": false,
       "hasCorners": false,
