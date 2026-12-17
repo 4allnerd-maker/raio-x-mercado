@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:56:50.763Z",
+  "updatedAt": "2026-12-17T12:45:10.348Z",
   "leagues": [
     {
       "code": "D1",
@@ -254,7 +254,7 @@
       "country": "Grécia",
       "leagueName": "Super League",
       "tier": "principal",
-      "matchCount": 2244,
+      "matchCount": 2245,
       "teamCount": 25,
       "hasHT": true,
       "hasCorners": true,
@@ -378,7 +378,7 @@
       "country": "Inglaterra",
       "leagueName": "League One",
       "tier": "principal",
-      "matchCount": 5032,
+      "matchCount": 5035,
       "teamCount": 60,
       "hasHT": true,
       "hasCorners": true,
@@ -409,7 +409,7 @@
       "country": "Inglaterra",
       "leagueName": "League Two",
       "tier": "principal",
-      "matchCount": 5081,
+      "matchCount": 5082,
       "teamCount": 54,
       "hasHT": true,
       "hasCorners": true,
