@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:18:58.744Z",
+  "updatedAt": "2026-12-19T11:46:41.618Z",
   "leagues": [
     {
       "code": "D1",
@@ -812,7 +812,7 @@
       "country": "Japão",
       "leagueName": "J1 League",
       "tier": "extra",
-      "matchCount": 3174,
+      "matchCount": 3176,
       "teamCount": 34,
       "hasHT": false,
       "hasCorners": false,
@@ -820,7 +820,7 @@
       "agg": {
         "avgGoals": 2.59,
         "pctBtts": 50.8,
-        "pctOver25": 48,
+        "pctOver25": 47.9,
         "pctHomeWin": 41.2,
         "pctDraw": 25.4,
         "pctAwayWin": 33.4
@@ -905,17 +905,17 @@
       "country": "Polônia",
       "leagueName": "Ekstraklasa",
       "tier": "extra",
-      "matchCount": 2818,
+      "matchCount": 2820,
       "teamCount": 32,
       "hasHT": false,
       "hasCorners": false,
       "hasCards": false,
       "agg": {
-        "avgGoals": 2.67,
+        "avgGoals": 2.66,
         "pctBtts": 53.5,
         "pctOver25": 49.9,
         "pctHomeWin": 44.4,
-        "pctDraw": 26.4,
+        "pctDraw": 26.5,
         "pctAwayWin": 29.1
       },
       "seasons": [
