@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:27:25.549Z",
+  "updatedAt": "2026-12-24T13:34:01.334Z",
   "leagues": [
     {
       "code": "D1",
@@ -254,7 +254,7 @@
       "country": "Grécia",
       "leagueName": "Super League",
       "tier": "principal",
-      "matchCount": 2252,
+      "matchCount": 2253,
       "teamCount": 25,
       "hasHT": true,
       "hasCorners": true,
@@ -264,8 +264,8 @@
         "pctBtts": 44.8,
         "pctOver25": 45.3,
         "pctHomeWin": 43.1,
-        "pctDraw": 26.7,
-        "pctAwayWin": 30.2
+        "pctDraw": 26.8,
+        "pctAwayWin": 30.1
       },
       "seasons": [
         "1718",
@@ -378,7 +378,7 @@
       "country": "Inglaterra",
       "leagueName": "League One",
       "tier": "principal",
-      "matchCount": 5047,
+      "matchCount": 5048,
       "teamCount": 60,
       "hasHT": true,
       "hasCorners": true,
@@ -502,13 +502,13 @@
       "country": "Portugal",
       "leagueName": "Primeira Liga",
       "tier": "principal",
-      "matchCount": 2886,
+      "matchCount": 2888,
       "teamCount": 30,
       "hasHT": true,
       "hasCorners": true,
       "hasCards": true,
       "agg": {
-        "avgGoals": 2.62,
+        "avgGoals": 2.63,
         "pctBtts": 48.7,
         "pctOver25": 49.4,
         "pctHomeWin": 43.9,
