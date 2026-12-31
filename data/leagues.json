@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:57:09.826Z",
+  "updatedAt": "2026-12-31T14:09:06.364Z",
   "leagues": [
     {
       "code": "D1",
@@ -99,7 +99,7 @@
       "country": "Escócia",
       "leagueName": "Premiership",
       "tier": "principal",
-      "matchCount": 2120,
+      "matchCount": 2126,
       "teamCount": 16,
       "hasHT": true,
       "hasCorners": true,
@@ -108,8 +108,8 @@
         "avgGoals": 2.71,
         "pctBtts": 49.1,
         "pctOver25": 52.2,
-        "pctHomeWin": 44.2,
-        "pctDraw": 23.6,
+        "pctHomeWin": 44.3,
+        "pctDraw": 23.7,
         "pctAwayWin": 32.1
       },
       "seasons": [
@@ -316,7 +316,7 @@
       "country": "Inglaterra",
       "leagueName": "Premier League",
       "tier": "principal",
-      "matchCount": 3590,
+      "matchCount": 3600,
       "teamCount": 34,
       "hasHT": true,
       "hasCorners": true,
@@ -324,10 +324,10 @@
       "agg": {
         "avgGoals": 2.84,
         "pctBtts": 52.9,
-        "pctOver25": 54.2,
-        "pctHomeWin": 44,
-        "pctDraw": 23.6,
-        "pctAwayWin": 32.3
+        "pctOver25": 54.3,
+        "pctHomeWin": 43.9,
+        "pctDraw": 23.7,
+        "pctAwayWin": 32.4
       },
       "seasons": [
         "1718",
@@ -347,15 +347,15 @@
       "country": "Inglaterra",
       "leagueName": "Championship",
       "tier": "principal",
-      "matchCount": 5244,
+      "matchCount": 5256,
       "teamCount": 48,
       "hasHT": true,
       "hasCorners": true,
       "hasCards": true,
       "agg": {
-        "avgGoals": 2.55,
+        "avgGoals": 2.56,
         "pctBtts": 51.4,
-        "pctOver25": 47.7,
+        "pctOver25": 47.8,
         "pctHomeWin": 43,
         "pctDraw": 26.6,
         "pctAwayWin": 30.4
@@ -378,7 +378,7 @@
       "country": "Inglaterra",
       "leagueName": "League One",
       "tier": "principal",
-      "matchCount": 5060,
+      "matchCount": 5072,
       "teamCount": 60,
       "hasHT": true,
       "hasCorners": true,
@@ -409,7 +409,7 @@
       "country": "Inglaterra",
       "leagueName": "League Two",
       "tier": "principal",
-      "matchCount": 5106,
+      "matchCount": 5118,
       "teamCount": 54,
       "hasHT": true,
       "hasCorners": true,
@@ -420,7 +420,7 @@
         "pctOver25": 47.1,
         "pctHomeWin": 42.8,
         "pctDraw": 27.2,
-        "pctAwayWin": 30
+        "pctAwayWin": 29.9
       },
       "seasons": [
         "1718",
@@ -502,18 +502,18 @@
       "country": "Portugal",
       "leagueName": "Primeira Liga",
       "tier": "principal",
-      "matchCount": 2892,
+      "matchCount": 2895,
       "teamCount": 30,
       "hasHT": true,
       "hasCorners": true,
       "hasCards": true,
       "agg": {
         "avgGoals": 2.63,
-        "pctBtts": 48.7,
+        "pctBtts": 48.8,
         "pctOver25": 49.4,
         "pctHomeWin": 43.9,
         "pctDraw": 23.9,
-        "pctAwayWin": 32.2
+        "pctAwayWin": 32.1
       },
       "seasons": [
         "1718",
